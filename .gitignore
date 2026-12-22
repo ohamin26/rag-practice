@@ -1,0 +1,46 @@
+# Environment variables and local credentials
+.env
+.env.*
+*.env
+*.env.*
+!/.env.example
+.envrc
+.streamlit/secrets.toml
+secrets.json
+credentials.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local vector stores and databases
+chorma/
+chroma/
+chroma_db/
+*.sqlite3*
+
+# Python environments, caches and notebook checkpoints
+.venv/
+venv/
+env/
+.python-version
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local editor, agent and runtime files
+.vscode/
+.idea/
+pyrightconfig.json
+.agents/
+.claude/
+.codex/
+.omx/
+*.log
+.DS_Store
+~$*.docx
